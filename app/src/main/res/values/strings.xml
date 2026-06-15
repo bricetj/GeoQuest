@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">GeoQuest</string>
+
+    <!-- Permissions Page Text -->
+    <string name="permissions_statement">GeoQuest needs access to your phone\'s location...</string>
+    <string name="permissions_question">Why do we need location access?</string>
+    <string name="perm_reason_1">GeoQuest only acquires your current location when verifying if you found a clue.</string>
+    <string name="perm_reason_2">GeoQuest does this by measuring the distance from your current location to that of a specific clue.</string>
+    <string name="perm_reason_3">Without access to \"Precise\" location, GeoQuest will not be able to locate you effectively.</string>
+    <string name="allow_access_button">Allow Access</string>
+
+    <!-- Permissions Denied Popup Text -->
+    <string name="perm_denied_title">Location Permission Denied</string>
+    <string name="perm_denied_text">GeoQuest needs access to your phone\'s precise location to function properly. To use GeoQuest, please visit your device\'s settings to enable precise location for this app.</string>
+
+    <!-- Start Page Text -->
+    <string name="start_page_subtitle">Durham, NC</string>
+    <string name="game_rules_subtitle">Rules</string>
+    <string name="game_rule_1">After starting your quest, you will be presented with a clue. Read the clue and travel to the destination you think it is describing.</string>
+    <string name="game_rule_2">When you arrive at the location, press \"Found It!\"</string>
+    <string name="game_rule_3">If you are at the wrong location, you will be notified to continue looking.</string>
+    <string name="game_rule_4">Each location has one additional hint to help you on your quest! The hint button is located in the upper right corner of the clue screen.</string>
+    <string name="game_rule_5">If correct, you will be presented with more information about the destination you found.</string>
+    <string name="game_rule_6">After reading the destination information, you can then press \"Continue\" to read your next clue.</string>
+    <string name="game_rule_7">After you solve all of the clues, your quest is complete, and you earn the title of \"GeoQuest Master\".</string>
+    <string name="game_rule_8">There will be a timer at the top of your screen, tracking how long it takes for you to complete the quest.</string>
+    <string name="game_rule_9">If at any point you want to discontinue the game, you can select the \"Cancel\" icon in the upper left corner of your screen.</string>
+    <string name="start_quest_button">Start Your Quest</string>
+
+    <!-- Clue Page Text -->
+    <string name="clue_number_subtitle">Clue #%1$d</string>
+    <string name="hint_popup_title">Hint</string>
+    <string name="where_am_I_question">Where is this?</string>
+    <string name="found_it_button">Found It!</string>
+    <string name="wrong_location_warning">You are at the wrong location!</string>
+    <string name="wrong_location_message">Keep searching! If you need a hint do not be afraid to request one.</string>
+
+    <!-- Clue Solved Page Text -->
+    <string name="clue_solved_subtitle_1">Well done!</string>
+    <string name="clue_solved_subtitle_2">You have found...</string>
+    <string name="info_subtitle">Information</string>
+    <string name="continue_button">Continue</string>
+
+    <!-- Hunt Complete Page Text -->
+    <string name="quest_comp_subtitle_1">Congratulations!</string>
+    <string name="quest_comp_subtitle_2">You have finished your quest by finding... </string>
+    <string name="home_button">Home</string>
+
+    <!-- Clue 1 Information Text -->
+    <string name="clue_1_title">Durham Bulls Baseball Stadium</string>
+    <string name="clue_1_text">Here you can watch fireworks on a summer night, eat hot dogs til your heart\'s delight, while watching your favorite team play under the lights.</string>
+    <string name="clue_1_hint">Once you are done here, you can catch a show nearby at the DPAC...</string>
+    <string name="clue_1_info">Located near Durham\'s American Tobacco Campus and the Durham Performing Arts Center, the Durham Bulls Baseball Stadium is home to Durham\'s premier AAA baseball team. They have 24 post-game fireworks shows throughout the summer as well as a special show on July 4th that light up the Durham skyline.</string>
+
+    <!-- Clue 2 Information Text -->
+    <string name="clue_2_title">The Streets at Southpoint</string>
+    <string name="clue_2_text">To buy last minute gifts for Christmas day, shopping here is my favorite place.</string>
+    <string name="clue_2_hint">When you are here, court is in session...the food court that is.</string>
+    <string name="clue_2_info">The Streets at Southpoint is Durham\'s largest shopping mall featuring indoor and outdoor stores, dining options, and a movie theater. It is extremely busy around the holiday season, but there is plenty of parking!</string>
+</resources>
